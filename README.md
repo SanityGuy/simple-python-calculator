@@ -15,7 +15,7 @@ A simple command line calculator written in Python as a mini school project.
 ## Run
 
 ```bash
-python calculator.py
+python main.py
 ```
 
 ## What I Learned
